@@ -1,6 +1,13 @@
 ## 📜 Script Method 📜
+![](https://i.postimg.cc/Hs9pDMsM/look.png)
+### How To Install
 1. **Install One Of The Extensions that let you use userscript. We recommend [ViolentMonkey](https://violentmonkey.github.io/) & [Tampermonkey](https://www.tampermonkey.net/)**
 2. **[Install The Script.](https://github.com/WiLuX-Source/Discord-Token-Login/raw/master/Token%20Login%20Script.user.js)**
+### How To Use
+- You can drag the window wherever you like and it is location will be saved.
+- Press CTRL and drag button to close the window.
+- Buttons do the functions what their name says.
+
 <br></br>
 
 ## ☄️ Extension Method ☄️

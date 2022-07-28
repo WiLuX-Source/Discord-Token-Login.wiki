@@ -1,1 +1,1 @@
-Welcome to the Discord-Token-Login wiki!
+Welcome, Here you will find how to use DC-Token-Login and solutions to your problems.

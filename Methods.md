@@ -12,12 +12,10 @@
 <br></br>
 
 ## ☄️ Extension Method ☄️
-1. **[Install The Extension.](https://github.com/WiLuX-Source/Discord-Token-Login/releases/tag/1.5)**
-2. **There are multiple ways to use an extension in Chromium & Firefox.**
-   1. **You can use the extension unpacked in Chromium & Firefox.**
-       - **Firefox deletes the extension when you load it unpacked!**
-   2. **You can install the extension packed**
-       - **There are flags you need to disable in order to install the extension method because of this extension not in the extension store** 
+### How To Install
+1. You have to disable certain flags, enable developer mode & have developer version of browser or you can use Opera GX & Ungoogled-Chromium it doesn't block any extensions `xpinstall.signatures.required` disable for firefox dev.
+2. **[Install The Extension.](https://github.com/WiLuX-Source/Discord-Token-Login/releases/tag/1.5)**
+### How To Use
 <br></br>
 
 ## 🔖 Bookmark Method 🔖

@@ -16,6 +16,14 @@
 1. You have to disable certain flags, enable developer mode & have developer version of browser or you can use Opera GX & Ungoogled-Chromium it doesn't block any extensions `xpinstall.signatures.required` disable for firefox dev.
 2. **[Install The Extension.](https://github.com/WiLuX-Source/Discord-Token-Login/releases/tag/1.5)**
 ### How To Use
+![](https://i.postimg.cc/X7L9v6dm/Howtouse.gif)
+
+Gif shows everything except "Add Account With Context Menu" & "Import/Export" features.
+
+If you want to add an account just right click to the icon or a textbox click disable javascript & add account to the list.
+
+Import & Export inside of the arrow buttons and it will tell you what to do.
+
 <br></br>
 
 ## 🔖 Bookmark Method 🔖

@@ -1,5 +1,6 @@
 ## 📜 Script Method 📜
-![](https://i.postimg.cc/Hs9pDMsM/look.png)
+<img src="https://i.postimg.cc/Hs9pDMsM/look.png" width="1152" height="423.9" />
+
 ### How To Install
 1. **Install One Of The Extensions that let you use userscript. We recommend [ViolentMonkey](https://violentmonkey.github.io/) & [Tampermonkey](https://www.tampermonkey.net/)**
 2. **[Install The Script.](https://github.com/WiLuX-Source/Discord-Token-Login/raw/master/Token%20Login%20Script.user.js)**

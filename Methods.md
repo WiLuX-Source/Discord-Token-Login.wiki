@@ -1,5 +1,5 @@
 ## 📜 Script Method 📜
-<img src="https://i.postimg.cc/Hs9pDMsM/look.png" width="1152" height="423.9" />
+<img src="https://i.postimg.cc/Hs9pDMsM/look.png" width="640" height="235.5" />
 
 ### How To Install
 1. **Install One Of The Extensions that let you use userscript. We recommend [ViolentMonkey](https://violentmonkey.github.io/) & [Tampermonkey](https://www.tampermonkey.net/)**

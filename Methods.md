@@ -27,7 +27,7 @@ Import & Export inside of the arrow buttons and it will tell you what to do.
 <br></br>
 
 ## 🔖 Bookmark Method 🔖
-1. **[Install The Bookmark Code Generator.](https://raw.githubusercontent.com/WiLuX-Source/Discord-Token-Login/master/Bookmark.html)**
-2. **Put your token into the required area.**
-3. **Add that code to your bookmark url.**
+### How To Install
+- **[Bookmark Generator](https://raw.githubusercontent.com/WiLuX-Source/Discord-Token-Login/master/Bookmark.html)** click the link and then right click then save it as HTML file.
+### How To Use
 <br></br>

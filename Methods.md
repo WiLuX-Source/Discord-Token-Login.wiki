@@ -28,6 +28,6 @@ Import & Export inside of the arrow buttons and it will tell you what to do.
 
 ## 🔖 Bookmark Method 🔖
 ### How To Install
-- **[Bookmark Generator](https://raw.githubusercontent.com/WiLuX-Source/Discord-Token-Login/master/Bookmark.html)** click the link and then right click then save it as HTML file.
+- **[Bookmark Generator](https://raw.githubusercontent.com/WiLuX-Source/Discord-Token-Login/master/Bookmark.html)** Right click the link and save it as HTML file.
 ### How To Use
 <br></br>

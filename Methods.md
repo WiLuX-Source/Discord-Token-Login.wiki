@@ -14,7 +14,7 @@
 ## ☄️ Extension Method ☄️
 ### How To Install
 1. You have to disable certain flags, enable developer mode & have developer version of browser or you can use Opera GX & Ungoogled-Chromium it doesn't block any extensions `xpinstall.signatures.required` disable for firefox dev.
-2. **[Install The Extension.](https://github.com/WiLuX-Source/Discord-Token-Login/releases/tag/1.5)**
+2. **[Install The Extension.](https://github.com/WiLuX-Source/Discord-Token-Login/releases/tag/1.7)**
 ### How To Use
 ![](https://i.postimg.cc/X7L9v6dm/Howtouse.gif)
 
@@ -28,7 +28,8 @@ Import & Export inside of the arrow buttons and it will tell you what to do.
 
 ## 🔖 Bookmark Method 🔖
 ### How To Install
-- **[Bookmark Generator](https://raw.githubusercontent.com/WiLuX-Source/Discord-Token-Login/master/Bookmark.html)** Right click the link and save it as HTML file.
+- Go to this [website](https://wilux-source.github.io/Discord-Token-Login/)
+
 ### How To Use
 ![bookmarklook](https://user-images.githubusercontent.com/61833703/181809124-cc3b29ef-7410-4a64-93d3-2a8df8b0c8d7.gif)
 ![bookmark2](https://user-images.githubusercontent.com/61833703/181809756-a5679136-4843-487d-8444-037a69e29c6b.gif)

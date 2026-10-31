@@ -25,13 +25,3 @@ If you want to add an account just right click to the icon or a textbox click di
 Import & Export inside of the arrow buttons and it will tell you what to do.
 
 <br></br>
-
-## 🔖 Bookmark Method 🔖
-### How To Install
-- Go to this [website](https://wilux-source.github.io/Discord-Token-Login/)
-
-### How To Use
-![bookmarklook](https://user-images.githubusercontent.com/61833703/181809124-cc3b29ef-7410-4a64-93d3-2a8df8b0c8d7.gif)
-![bookmark2](https://user-images.githubusercontent.com/61833703/181809756-a5679136-4843-487d-8444-037a69e29c6b.gif)
-
-<br></br>
